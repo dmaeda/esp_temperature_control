@@ -45,6 +45,10 @@ esp_err_t esp_temperature_control_init(
 
 void esp_temperature_control_update_current_temperature(float temperature_c);
 float esp_temperature_control_get_current_temperature(void);
+float esp_temperature_control_get_min_temperature(void);
+float esp_temperature_control_get_max_temperature(void);
+esp_err_t esp_temperature_control_set_thresholds(float min_temperature_c,
+									 float max_temperature_c);
 esp_err_t esp_temperature_control_set_min_temperature(float min_temperature_c);
 esp_err_t esp_temperature_control_set_max_temperature(float max_temperature_c);
 esp_err_t esp_temperature_control_register_min_temperature_callback(
